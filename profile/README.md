@@ -7,6 +7,6 @@ Hello there, we are the [Earth System Modelling Group at Technical University Mu
 Our research group is also part of the development of new Earth System Model components with novel approaches using e.g. GPU acceleration and  automatic differentiation (AD): 
 
 * ☁️ [SpeedyWeather.jl](https://github.com/SpeedyWeather/SpeedyWeather.jl): A global, spectral atmospheric model with an everything flexible attitude,
-* 🌱 [Terrarium.jl](https://github.com/TUM-PIK-ESM/Terrarium.jl): Modelling land and ecosystems across temporal and spatial scales,
+* 🌱 [Terrarium.jl](https://github.com/TUM-PIK-ESM/Terrarium.jl): Modelling land and terrestrial ecosystems across temporal and spatial scales,
 * 🌾 [NeuralCrop.jl](https://github.com/yunan-l/NeuralCrop.jl): A differentiable global gridded crop model combining physics with machine learning.
 
